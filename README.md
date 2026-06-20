@@ -7,7 +7,7 @@ weapon line-up to **Etherium**, the end-game material from **Enigmatic Legacy** 
 you can wield greatswords, longbows, halberds, scythes and more forged from the
 Ether.
 
-## ⚔️ Content
+## Content
 
 Every Spartan Weaponry weapon type (24 in total) is available in **Etherium**:
 
@@ -22,7 +22,7 @@ Every Spartan Weaponry weapon type (24 in total) is available in **Etherium**:
 - **Material stats** (configurable, defaults): harvest level 5 · 8888 durability ·
   +8 attack damage · enchantability 35.
 
-## 🛡️ Etherium Shield (signature trait)
+## Etherium Shield (signature trait)
 
 Channel your own life into an Etherium shield — a high-risk, high-reward loop:
 
@@ -40,7 +40,7 @@ All shield values (threshold, reduction, drain amount, reach) are configurable i
 `config/enigmaticspartan-common.toml` (defaults mirror Enigmatic Legacy's etherium
 shield).
 
-## 📦 Requirements
+## Requirements
 
 This is an **add-on** — all of the following are required:
 
@@ -49,28 +49,3 @@ This is an **add-on** — all of the following are required:
 - **Spartan Toolkit**
 - **Enigmatic Legacy** 2.30.1+
 
-## 🔨 Building
-
-The dependency jars are **not** included in this repository. Place them in `libs/`
-before building:
-
-```
-libs/SpartanWeaponry-3.2.1.jar
-libs/spartantoolkit-1.6.1.jar
-libs/EnigmaticLegacy-2.30.1.jar
-```
-
-Then run `gradlew build`; the jar is produced under `build/libs/`.
-
-## ❤️ Credits
-
-- **Spartan Weaponry** by *ObliviousSpartan* — the weapon framework this builds on;
-  item textures are recolored from its assets.
-- **Spartan Toolkit** by *krelox* — the add-on framework.
-- **Enigmatic Legacy** by *Aizistral* — the Etherium material, Ender Rod and shield it
-  integrates with.
-- Add-on author: **max-z**.
-
-## Languages
-
-English · Simplified Chinese (简体中文)
