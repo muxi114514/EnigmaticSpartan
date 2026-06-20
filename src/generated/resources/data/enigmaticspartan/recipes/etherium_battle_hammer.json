@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battle_hammer"
+      ]
+    }
+  ],
+  "group": "spartanweaponry:battle_hammer",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/etherium"
+    },
+    "|": {
+      "item": "enigmaticlegacy:ender_rod"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    " | "
+  ],
+  "result": {
+    "item": "enigmaticspartan:etherium_battle_hammer"
+  }
+}

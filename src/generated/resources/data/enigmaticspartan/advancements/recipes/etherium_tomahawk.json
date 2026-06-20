@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "enigmaticspartan:etherium_tomahawk"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_etherium": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "forge:ingots/etherium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_etherium",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "enigmaticspartan:etherium_tomahawk"
+    ]
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,11 @@
+.gradle/
+build/
+run/
+server/
+*.refmap.json
+.idea/
+*.iml
+libs/*.jar
+.claude/
+# 第三方参考源码，仅本地借鉴，不纳入仓库
+Enigmatic-Legacy-Plus-main/

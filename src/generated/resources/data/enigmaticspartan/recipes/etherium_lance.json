@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "lance"
+      ]
+    }
+  ],
+  "group": "spartanweaponry:lance",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/etherium"
+    },
+    "/": {
+      "item": "enigmaticlegacy:ender_rod"
+    },
+    "|": {
+      "item": "enigmaticlegacy:ender_rod"
+    }
+  },
+  "pattern": [
+    "  #",
+    "#/ ",
+    "|# "
+  ],
+  "result": {
+    "item": "enigmaticspartan:etherium_lance"
+  }
+}

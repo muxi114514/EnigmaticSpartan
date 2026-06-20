@@ -1,0 +1,45 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT License"
+
+[[mods]]
+modId="enigmaticspartan"
+version="1.0.0"
+displayName="EnigmaticSpartan"
+authors="max-z"
+description='''Spartan Weaponry weapons forged from Enigmatic Legacy's Etherium.'''
+
+[[dependencies.enigmaticspartan]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.enigmaticspartan]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.enigmaticspartan]]
+    modId="spartanweaponry"
+    mandatory=true
+    versionRange="[3.2.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.enigmaticspartan]]
+    modId="spartantoolkit"
+    mandatory=true
+    versionRange="[1.6.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.enigmaticspartan]]
+    modId="enigmaticlegacy"
+    mandatory=true
+    versionRange="[2.30.1,)"
+    ordering="AFTER"
+    side="BOTH"
